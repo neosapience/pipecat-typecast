@@ -3138,7 +3138,7 @@ wheels = [
 
 [[package]]
 name = "typecast-python"
-version = "0.5.3"
+version = "0.5.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -3149,9 +3149,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0f/40/40ba7dd7e464d01354d2bf630b941627e228415c5e059e64334ab4d9f14c/typecast_python-0.5.3.tar.gz", hash = "sha256:3330f877895af55e6252858ccaba59737e743c7ffff77b0104876868633bb2f4", size = 30715, upload-time = "2026-10-29T07:31:43.601Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/88/33/8ec6e9e88fc270893d61c965517aff028413b1fc6743697cdb3c84a04de8/typecast_python-0.5.4.tar.gz", hash = "sha256:6b0b622ec9b69dc4ce81570946fdaa43be4ae07ee9f03e569e954fb2cbf321a8", size = 30740, upload-time = "2026-11-30T04:52:16.022Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/40/7c/cc95f1949ae54e400b714f2f1db909d9fc04d87545ec52fd415991623147/typecast_python-0.5.3-py3-none-any.whl", hash = "sha256:db4b48a20a4c6d2a1dd05c6d93d0febc3beff5d9cbb4fc35e4674cb5317b062a", size = 40487, upload-time = "2026-10-29T07:31:42.308Z" },
+    { url = "https://files.pythonhosted.org/packages/2a/54/6760d35b83ef4366458df35cfd63a4db0ecd6e39c856dcfe70b679bbc70f/typecast_python-0.5.4-py3-none-any.whl", hash = "sha256:ca66dbca999f264c08ee92dbceb96791bbfcbf2ccce3ea1daba31f2789303c68", size = 40525, upload-time = "2026-11-30T04:52:14.985Z" },
 ]
 
 [[package]]
